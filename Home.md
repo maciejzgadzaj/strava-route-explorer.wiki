@@ -1,1 +1,3 @@
-Welcome to the strava-route-explorer wiki!
+- [About](About)
+- [Frequently Asked Questions](FAQ)
+- [Developers](Developers)
