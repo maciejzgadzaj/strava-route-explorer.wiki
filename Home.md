@@ -1,3 +1,4 @@
 - [About](About)
 - [Frequently Asked Questions](FAQ)
 - [Developers](Developers)
+- [Credits](Credits)
