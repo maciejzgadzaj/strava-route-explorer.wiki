@@ -14,6 +14,13 @@ Very simple - to allow you, and other athletes, to browse and search each other 
 2. Once you authorize the app with Strava, you will be able to [explore all the routes already synchronized by other athletes](https://routes.pariscyclinggroup.com/routes), either just paging through the full list, or searching by their name, distance, total ascent, start and/or end point location, author etc.
 
 
+## How to search for routes?
+
+It can be as simple as entering the name of the place where you would like to go in the _Route_ field - for example [Chartres](https://routes.pariscyclinggroup.com/routes?filter%5Bname%5D=Chartres) - and hitting _Enter_.
+
+Or it can be quite complicated, with lots of filtering options available - there is a whole [separate page](Search-help) describing how to use them all.
+
+
 ## Which routes are synchronized?
 
 After you authorize the app with Strava, you will be redirected to the route synchronization page, where you will be able to manually select which of your public routes you want to share with community.

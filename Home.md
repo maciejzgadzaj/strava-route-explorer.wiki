@@ -1,4 +1,5 @@
 - [About](About)
+- [Searching for routes](Search-help)
 - [Frequently Asked Questions](FAQ)
-- [Developers](Developers)
+- [For developers](Developers)
 - [Credits](Credits)
