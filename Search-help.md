@@ -109,6 +109,8 @@ For example:
 
 ### Segments
 
+> This has been temporarily disabled as Strava does not seem to return segments when fetching all athlete's routes, only when fetching a single route, which is a bummer.
+
 Filters routes by segments the route is passing through.
 
 Supports _implied boolean logic_ with keyword searching and its [logical operators](#logical-operators).
