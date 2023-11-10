@@ -26,7 +26,7 @@
 
 ## Icons
 
-- [Material Icons](https://developers.google.com/fonts/docs/material_icons)
+- [Material Icons](https://developers.google.com/fonts/docs/material_icons) by [Google](https://github.com/google/)
 - [Home free icon](https://www.flaticon.com/free-icon/home_263115#term=home&page=1&position=2) by [Freepik](https://www.flaticon.com/authors/freepik)
 - [Road with two placeholders free icon](https://www.flaticon.com/free-icon/road-with-two-placeholders_55233#term=distance&page=1&position=11) by [Freepik](https://www.flaticon.com/authors/freepik)
 - [Rising graph free icon](https://www.flaticon.com/free-icon/rising-graph_3502#term=rising&page=1&position=19) by [Daniel Bruce](https://www.flaticon.com/authors/daniel-bruce)
