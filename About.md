@@ -13,13 +13,19 @@ This app is supposed to help a little with this issue, by allowing athletes to s
 
 ### How does it work?
 
-If you already have Strava account - when using the app for the very first time just [authorize it with Strava](https://routes.pariscyclinggroup.com/strava/auth), which will also synchronize your public routes and make them available for everyone else to easily browse and search through. 
+If you already have Strava account - when using the app for the very first time just [authorize it with Strava](https://stravaroutes.com/strava/auth), which will also synchronize your public routes and make them available for everyone else to easily browse and search through. 
+
+![Synchronize your routes](https://lh3.googleusercontent.com/pw/ADCreHfXGJu9xqxUnyn9j-taJ0StV4XPfzTeW27wpKtHTkGHqrBf0Dzyd9Zn2SNzp2z3GDtSZ0Yhrt7neUEG2crWzyH7PnxSQF7to3WO1ctkPGdiyxOMU9_Bvc_rWvXizPJ8hzLhVdwvhmTbcA8znP7m8Mzrzg=w1545-h757-s-no-gm?authuser=0)
 
 Don't worry though, you will be able to manually select which of your public routes you want to share with the community before publishing them all. 
+
+![Manage your routes](https://lh3.googleusercontent.com/pw/ADCreHeeVP08SPgks4SQbjVmMCFv1tzMGPxl4_Swlught5BINt_lcnl8sFYN3R9jxk1BA5MX-1En_bLJdFIqT9yBi6fmY9S65RC_ZD_nBsLsLhok7wIe2505rKvw_HOqLkq7deF1MxOTwDOWykQii1Mc089NaA=w1530-h757-s-no-gm?authuser=0)
 
 If you do not have Strava account yet - what are you waiting for? Just [sign up for a new one](https://www.strava.com/register/free), it's completely free!
 
 Once you authorize the app with Strava and sync your routes, you will be able to [explore all routes already synchronized by other athletes](https://routes.pariscyclinggroup.com/routes), either just paging through the full list, or searching by their name, distance, total ascent, start and/or end point location, author etc.
+
+![Browse routes](https://lh3.googleusercontent.com/pw/ADCreHfENbDmzEqRWWnt7A99eMU0NnrtUn9zmFZWSh8hzBhI6gq0edzlKMSkl1eG4mT57TrX2Wt0T3JKtGvp26Lq_9unHNNcmGc67SqCkjLRlZ-LMZpCu8yqDMiciyNb4kF6qE7u3xrvBU7bNbru322ove1Q2g=w1530-h747-s-no-gm?authuser=0)
  
 
 ### Bugs and new features
