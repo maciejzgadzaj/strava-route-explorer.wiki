@@ -72,6 +72,22 @@ For example:
 
 ## Advanced filters
 
+### Start
+
+Filters routes by their start location (or proximity thereof).
+
+For example:
+- find routes starting within 100 m from [La Grande Cascade parking lot in Bois de Boulogne](https://routes.pariscyclinggroup.com/routes?filter%5Bstart%5D=La+Grande+Cascade%2C+Paris%2C+%C3%8Ele-de-France%2C+France+m%C3%A9tropolitaine%2C+92150%2C+France&filter%5Bstart_dist%5D=0.1&filter%5Bstart_latlon%5D=48.8634236%2C2.2410624)
+
+
+### End
+
+Filters routes by their end location (or proximity thereof).
+
+For example:
+- find routes which [end within 500 m from Café Seguin in Boulogne-Billancourt](https://routes.pariscyclinggroup.com/routes?filter%5Bstart%5D=Place+de+la+Porte+de+Ch%C3%A2tillon%2C+Petit-Montrouge%2C+14e%2C+Paris%2C+%C3%8Ele-de-France%2C+France+m%C3%A9tropolitaine%2C+75014%2C+France&filter%5Bstart_dist%5D=0.1&filter%5Bstart_latlon%5D=48.8242199%2C2.3192059&filter%5Bend%5D=Caf%C3%A9+Seguin%2C+Cours+de+l%27%C3%8Ele+Seguin%2C+Boulogne-Billancourt%2C+Hauts-de-Seine%2C+%C3%8Ele-de-France%2C+France+m%C3%A9tropolitaine%2C+92100%2C+France&filter%5Bend_dist%5D=0.5&filter%5Bend_latlon%5D=48.8274648%2C2.2348084) (which also start at Place de la Porte de Châtillon, Paris) 
+
+
 ### Tags
 
 > This has been temporarily disabled, pending finding either a resourceful enough hosting (or a sponsor), or enough time to optimize the way the routes are being tagged.
@@ -141,21 +157,6 @@ For example:
 
   Find routes that pass through segment “Butte des Vignes, Chateau de la Madeleine”.
 
-
-### Start
-
-Filters routes by their start location (or proximity thereof).
-
-For example:
-- find routes starting within 100 m from [La Grande Cascade parking lot in Bois de Boulogne](https://routes.pariscyclinggroup.com/routes?filter%5Bstart%5D=La+Grande+Cascade%2C+Paris%2C+%C3%8Ele-de-France%2C+France+m%C3%A9tropolitaine%2C+92150%2C+France&filter%5Bstart_dist%5D=0.1&filter%5Bstart_latlon%5D=48.8634236%2C2.2410624)
-
-
-### End
-
-Filters routes by their end location (or proximity thereof).
-
-For example:
-- find routes which [end within 500 m from Café Seguin in Boulogne-Billancourt](https://routes.pariscyclinggroup.com/routes?filter%5Bstart%5D=Place+de+la+Porte+de+Ch%C3%A2tillon%2C+Petit-Montrouge%2C+14e%2C+Paris%2C+%C3%8Ele-de-France%2C+France+m%C3%A9tropolitaine%2C+75014%2C+France&filter%5Bstart_dist%5D=0.1&filter%5Bstart_latlon%5D=48.8242199%2C2.3192059&filter%5Bend%5D=Caf%C3%A9+Seguin%2C+Cours+de+l%27%C3%8Ele+Seguin%2C+Boulogne-Billancourt%2C+Hauts-de-Seine%2C+%C3%8Ele-de-France%2C+France+m%C3%A9tropolitaine%2C+92100%2C+France&filter%5Bend_dist%5D=0.5&filter%5Bend_latlon%5D=48.8274648%2C2.2348084) (which also start at Place de la Porte de Châtillon, Paris) 
 
 
 ## Logical operators
