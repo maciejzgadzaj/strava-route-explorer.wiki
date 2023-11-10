@@ -4,7 +4,9 @@ Right, that's long gone now. No _Clusterer_ anymore either.
 
 Now we have [_Route Builder_](https://www.strava.com/routes/new), [_Global Heatmap_](https://www.strava.com/heatmap) and [_Local City Guides_](https://www.strava.com/local/) - which are all great, but still there is no way to easily search for interesting routes in the area made and tested by other athletes. Even though [everyone and their dog has been asking for it for years now](https://support.strava.com/hc/en-us/community/posts/208839377-Search-or-Explore-feature-for-Strava-Routes).
 
-The times, however, they are a changin'. Say hello to [**Strava Route Explorer**](https://routes.pariscyclinggroup.com/)!
+The times, however, they are a changin'. Say hello to [**Strava Route Explorer**](https://stravaroutes.com/)!
+
+![Strava Route Explorer](https://lh3.googleusercontent.com/pw/ADCreHcRd7Al6z0FzbtE-LZsS-ZPXqOkLWy2rbFcqeMts2pGNdU47TLeAMCBQv6kBs4kacFzFCyilqrANjFbo_EpprQduwgzDxKo3mSoisUb3IQOgVpBE8VrmrSXOziTGGSlsp0dHHDZCKsjQkGB1U73D-urYw=w1530-h757-s-no-gm?authuser=0)
 
 This app is supposed to help a little with this issue, by allowing athletes to synchronize their public routes into a catalog accessible and searchable by all (and by _all_ we mean those who authorize themselves with Strava first - we respect your privacy after all, and will not allow just anyone to access your routes - only other like-minded athletes).
 
