@@ -1,6 +1,6 @@
 ## Environment
 
-- developed in PHP / [Symfony 6](https://symfony.com/) - see full rquirements in [composer.json](https://github.com/maciejzgadzaj/strava-route-explorer/blob/master/composer.json)
+- developed in PHP 8 / [Symfony 6](https://symfony.com/) - see full rquirements in [composer.json](https://github.com/maciejzgadzaj/strava-route-explorer/blob/master/composer.json)
 - list of external APIs used is [here](Credits#APIs)
 
 
