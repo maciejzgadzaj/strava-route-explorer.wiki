@@ -22,11 +22,11 @@ Once you authorize the app with Strava and sync your routes, you will be able to
 
 ### Bugs and new features
 
-Please keep in mind that this is still an **alpha version**.
+Please keep in mind that this is a permanent beta version.
 
-The development has been started not that long ago (beginning of August 2018), and is still ongoing (on evenings and/or weekends in-between the rides and other "exercises"), so you might encounter some bugs. We hope you won't, but if you do, please report them in the [project issue queue on GitHub](https://github.com/maciejzgadzaj/strava-route-explorer/issues), or in our app-related [WhatsApp group](https://chat.whatsapp.com/4JQyW36fqxL3VzFja0115c).
+The development has been started not that long ago (beginning of August 2018), and is still occasionally ongoing (on evenings and/or weekends in-between the rides and other "exercises"), so you might encounter some bugs. I hope you won't, but if you do, please report them in the [project issue queue on GitHub](https://github.com/maciejzgadzaj/strava-route-explorer/issues), or in the app-related [WhatsApp group](https://chat.whatsapp.com/4JQyW36fqxL3VzFja0115c).
 
-The same applies to enhancements and new feature ideas - just create a new issue on GitHub, or let us know in the group. (Or perhaps join [one of our rides](https://www.meetup.com/Paris-Cycling-B-Group/) for a real-life chat?)
+The same applies to enhancements and new feature ideas - just create a new issue on GitHub, or let me know in the group.
 
 ### Developers
 
