@@ -74,6 +74,8 @@ For example:
 
 ### Tags
 
+> This has been temporarily disabled, pending finding either a resourceful enough hosting (or a sponsor), or enough time to optimize the way the routes are being tagged.
+
 Filters routes by tags. (Currently supports only towns the route is passing through.)
 
 Supports _implied boolean logic_ with keyword searching and its [logical operators](#logical-operators).
