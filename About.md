@@ -23,7 +23,7 @@ Don't worry though, you will be able to manually select which of your public rou
 
 If you do not have Strava account yet - what are you waiting for? Just [sign up for a new one](https://www.strava.com/register/free), it's completely free!
 
-Once you authorize the app with Strava and sync your routes, you will be able to [explore all routes already synchronized by other athletes](https://routes.pariscyclinggroup.com/routes), either just paging through the full list, or searching by their name, distance, total ascent, start and/or end point location, author etc.
+Once you authorize the app with Strava and sync your routes, you will be able to [explore all routes already synchronized by other athletes](https://stravaroutes.com/routes), either just paging through the full list, or searching by their name, distance, total ascent, start and/or end point location, author etc.
 
 ![Browse routes](https://lh3.googleusercontent.com/pw/ADCreHfENbDmzEqRWWnt7A99eMU0NnrtUn9zmFZWSh8hzBhI6gq0edzlKMSkl1eG4mT57TrX2Wt0T3JKtGvp26Lq_9unHNNcmGc67SqCkjLRlZ-LMZpCu8yqDMiciyNb4kF6qE7u3xrvBU7bNbru322ove1Q2g=w1530-h747-s-no-gm?authuser=0)
  
