@@ -18,8 +18,8 @@ cd strava-route-explorer
 composer install
 
 # Setup the .env file and configure database, Strava and MapQuest API access details:
-cp .env.dist .env
-vim .env
+cp .env .env.local
+vim .env.local
 
 # Create database and schema:
 php bin/console doctrine:database:create
