@@ -10,18 +10,4 @@ Full source code is available on GitHub at [https://github.com/maciejzgadzaj/str
 
 ## Installation
 
-```
-git clone git@github.com:maciejzgadzaj/strava-route-explorer.git strava-route-explorer
-cd strava-route-explorer
-
-# Resolve and install dependencies:
-composer install
-
-# Setup the .env file and configure database, Strava and MapQuest API access details:
-cp .env .env.local
-vim .env.local
-
-# Create database and schema:
-php bin/console doctrine:database:create
-php bin/console doctrine:schema:update --force
-```
+See [For developers](https://github.com/maciejzgadzaj/strava-route-explorer/wiki/Developers#installation)
