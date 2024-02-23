@@ -4,9 +4,9 @@ Right, that's long gone now. No _Clusterer_ anymore either.
 
 Now we have [_Route Builder_](https://www.strava.com/routes/new), [_Global Heatmap_](https://www.strava.com/heatmap) and [_Local City Guides_](https://www.strava.com/local/) - which are all great, but still there is no way to easily search for interesting routes in the area made and tested by other athletes. Even though [everyone and their dog has been asking for it for years now](https://support.strava.com/hc/en-us/community/posts/208839377-Search-or-Explore-feature-for-Strava-Routes).
 
-The times, however, they are a changin'. Say hello to [**Strava Route Explorer**](https://stravaroutes.com/)!
+The times, however, they are a changin'. Say hello to [**Route Explorer for Strava**](https://stravaroutes.com/)!
 
-![Strava Route Explorer](https://lh3.googleusercontent.com/pw/ADCreHcRd7Al6z0FzbtE-LZsS-ZPXqOkLWy2rbFcqeMts2pGNdU47TLeAMCBQv6kBs4kacFzFCyilqrANjFbo_EpprQduwgzDxKo3mSoisUb3IQOgVpBE8VrmrSXOziTGGSlsp0dHHDZCKsjQkGB1U73D-urYw=w1530-h757-s-no-gm?authuser=0)
+![Route Explorer for Strava](https://lh3.googleusercontent.com/pw/ABLVV85Ib1SGU59qGf-acuORzCq5w_QFdibL31YtAHW7DvufZ0GIpyw1gMULmMvhX5rCaGPzJOGh1CkMeWRgdKaivagtgxqyfOLgOEauoGHmossrJRgESlHsrUyhqRCH7mb0l3gojZ-DZWSdZMmHmMsaobfj-w=w2000-no-tmp.jpg)
 
 This app is supposed to help a little with this issue, by allowing athletes to synchronize their public routes into a catalog accessible and searchable by all (and by _all_ we mean those who authorize themselves with Strava first - we respect your privacy after all, and will not allow just anyone to access your routes - only other like-minded athletes).
 
@@ -25,7 +25,7 @@ If you do not have Strava account yet - what are you waiting for? Just [sign up 
 
 Once you authorize the app with Strava and sync your routes, you will be able to [explore all routes already synchronized by other athletes](https://stravaroutes.com/routes), either just paging through the full list, or searching by their name, distance, total ascent, start and/or end point location, author etc.
 
-![Browse routes](https://lh3.googleusercontent.com/pw/ADCreHfENbDmzEqRWWnt7A99eMU0NnrtUn9zmFZWSh8hzBhI6gq0edzlKMSkl1eG4mT57TrX2Wt0T3JKtGvp26Lq_9unHNNcmGc67SqCkjLRlZ-LMZpCu8yqDMiciyNb4kF6qE7u3xrvBU7bNbru322ove1Q2g=w1530-h747-s-no-gm?authuser=0)
+![Browse routes](https://lh3.googleusercontent.com/pw/ABLVV85gFQtQ6BY3nW4GT_LWp3AlTXFsfvMI7GX1CTr5Gh3yG6VoXYW69eB-5ZBex5GQpguj0qSH90Q2FWeBHzb1-dMyytPKbvxLPAlEEaPFTnBEaZVdWic28gvmdTUxpjny19FGeHVySP1zQqbyjTtGBootwQ=w2000-no-tmp.jpg)
  
 
 ### Bugs and new features
